@@ -1,0 +1,12 @@
+
+.env
+.env.local
+.env.*.local
+.venv/
+venv/
+__pycache__/
+*.pyc
+storage/
+node_modules/
+dist/
+request_budget.json
